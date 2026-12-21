@@ -60,7 +60,7 @@ knitr::kable(meta)
 
 ## 1.1 Bendros genų raiškos matricos sudarymas
 
-Įvesties failai (kelias nuo šio Rmd aplanko): pateikta matrica `data/DEG_data_lung_V3.tsv` (repozitorijoje jos nėra, ją reikia įdėti pačiam), HW3 featureCounts rezultatas `data/featureCounts.txt.gz` ir HW3 kallisto rezultatai `data/kallisto/<SRR>/abundance.tsv.gz` (suspausti gzip, kad tilptų į GitHub).
+Įvesties failai (kelias nuo šio Rmd aplanko): pateikta matrica `data/DEG_data_lung_V3.tsv` (repozitorijoje jos nėra, ją reikia įdėti pačiam), HW3 featureCounts rezultatas `data/featureCounts.txt.gz` ir HW3 kallisto rezultatai `data/kallisto/<SRR>/abundance.tsv.gz` (suspausti gzip, kad tilptų į GitHub; kallisto `target_id` stulpelyje palikti tik `ENST|ENSG` ID, kiti GENCODE pavadinimo laukai pašalinti, skaičiai nepakeisti).
 
 Pateiktoje matricoje genai pažymėti NCBI Entrez ID, o HW3 rezultatuose (GENCODE v48 anotacija) – Ensembl ID. Todėl Ensembl ID (be versijos) konvertuojami į Entrez ID su `org.Hs.eg.db`; jei keli Ensembl genai atitinka tą patį Entrez ID, jų nuskaitymai sumuojami. Kallisto transkriptų įverčiai sujungiami į genų lygmens nuskaitymus su `tximport` (transkriptas → genas lentelė sudaroma iš GENCODE transkriptų pavadinimų, kuriuose yra ir geno ID).
 
